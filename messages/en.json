@@ -244,5 +244,90 @@
         "Date Formatter and Excel Formula Helper"
       ]
     }
+  },
+  "productivity": {
+    "tasks": {
+      "title": "Tasks",
+      "subtitle": "Organize work by status and priority.",
+      "add": "Add task",
+      "addTask": "Create task",
+      "editTask": "Edit task",
+      "dialogDescription": "Create or update a task for your workspace.",
+      "titleField": "Task title",
+      "description": "Description",
+      "statusField": "Status",
+      "priorityField": "Priority",
+      "dueDate": "Due date",
+      "search": "Search tasks...",
+      "allStatuses": "All statuses",
+      "allPriorities": "All priorities",
+      "empty": "No tasks match these filters.",
+      "saved": "Task saved.",
+      "deleted": "Task deleted.",
+      "complete": "Mark completed",
+      "reopen": "Reopen task",
+      "status": {
+        "pending": "Pending",
+        "in_progress": "In progress",
+        "completed": "Completed"
+      },
+      "priority": {
+        "low": "Low",
+        "medium": "Medium",
+        "high": "High"
+      }
+    },
+    "notes": {
+      "title": "Personal Notes",
+      "subtitle": "Write, search, pin, and organize Markdown notes.",
+      "add": "New note",
+      "addNote": "Create note",
+      "editNote": "Edit note",
+      "dialogDescription": "Markdown is supported for bilingual content.",
+      "titleField": "Note title",
+      "content": "Content",
+      "tags": "Tags",
+      "tagsPlaceholder": "work, personal, ideas",
+      "pinned": "Pin this note",
+      "preview": "Preview",
+      "editMarkdown": "Edit Markdown",
+      "noContent": "No content",
+      "search": "Search notes...",
+      "empty": "No notes match your search.",
+      "saved": "Note saved.",
+      "deleted": "Note deleted.",
+      "saving": "Saving...",
+      "autoSaved": "Saved automatically",
+      "autoSaveError": "Could not save automatically"
+    },
+    "calendar": {
+      "title": "Calendar",
+      "subtitle": "Plan birthdays, bills, reminders, and important dates.",
+      "add": "Add event",
+      "addEvent": "Create event",
+      "editEvent": "Edit event",
+      "dialogDescription": "Events use Asia/Dhaka for Asia/Dhaka default dates.",
+      "titleField": "Event title",
+      "description": "Description",
+      "eventType": "Event type",
+      "startDate": "Start date",
+      "startTime": "Start time",
+      "endTime": "End time",
+      "allDay": "All day",
+      "yearly": "Repeat yearly",
+      "today": "Today",
+      "previousMonth": "Previous month",
+      "nextMonth": "Next month",
+      "saved": "Event saved.",
+      "deleted": "Event deleted.",
+      "weekDays": ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
+      "type": {
+        "general": "General",
+        "birthday": "Birthday",
+        "important": "Important",
+        "bill": "Bill",
+        "reminder": "Reminder"
+      }
+    }
   }
 }

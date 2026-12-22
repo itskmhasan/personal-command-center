@@ -34,6 +34,7 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-hook-form": "^7.94.0",
+    "react-markdown": "^10.1.0",
     "recharts": "^3.11.3",
     "server-only": "^0.0.1",
     "sonner": "^2.0.8",
@@ -52,6 +53,7 @@
     "eslint-config-next": "16.5.3",
     "jsdom": "^31.3.0",
     "prettier": "^3.10.3",
+    "supabase": "^3.7.0",
     "tailwindcss": "4.3.3",
     "typescript": "^5",
     "vitest": "^5.1.2"

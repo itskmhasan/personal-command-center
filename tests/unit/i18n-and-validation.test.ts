@@ -3,6 +3,7 @@ import en from "../../messages/en.json";
 import bn from "../../messages/bn.json";
 import { createLoginSchema } from "@/lib/validations/auth";
 import { userSettingsSchema } from "@/lib/validations/settings";
+import { eventSchema, noteSchema, taskSchema } from "@/lib/validations/productivity";
 
 function flattenKeys(obj: Record<string, unknown>, prefix = ""): string[] {
   const keys: string[] = [];
@@ -51,5 +52,33 @@ describe("validation schemas", () => {
     if (valid.success) {
       expect(valid.data.currency).toBe("BDT");
     }
+  });
+
+  it("validates Phase 2 task, note, and event inputs", () => {
+    expect(taskSchema.safeParse({
+      title: "Review project",
+      description: "Complete the Phase 2 review",
+      status: "pending",
+      priority: "high",
+      dueDate: "2026-12-31",
+    }).success).toBe(true);
+
+    expect(noteSchema.safeParse({
+      title: "বার্তা",
+      content: "# বাংলা\nHello",
+      tags: ["personal", "ideas"],
+      isPinned: true,
+    }).success).toBe(true);
+
+    expect(eventSchema.safeParse({
+      title: "Birthday",
+      eventType: "birthday",
+      startDate: "2026-12-25",
+      startTime: "09:00",
+      endDate: "",
+      endTime: "10:00",
+      allDay: true,
+      recurrenceYearly: true,
+    }).success).toBe(true);
   });
 });

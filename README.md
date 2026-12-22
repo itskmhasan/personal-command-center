@@ -1,10 +1,9 @@
-<<<<<<< HEAD
 # Personal Command Center
 
 A private, bilingual (English & বাংলা), dark-mode personal productivity and information management platform built with Next.js App Router, TypeScript (strict mode), Tailwind CSS, Supabase, PostgreSQL, and `next-intl`.
 
-> **Current Status: Phase 1 — Foundation Complete**
-> Phases 2–5 module routes are scaffolded inside the navigation shell and scheduled for incremental delivery.
+> **Current Status: Phase 2 — Productivity Complete**
+> Tasks, Markdown notes, and calendar events are connected to Supabase. Phases 3–5 remain scheduled.
 
 ---
 
@@ -33,7 +32,9 @@ A private, bilingual (English & বাংলা), dark-mode personal productivit
 │   └── migrations/
 │       ├── 0001_initial_schema.sql
 │       ├── 0002_rls_and_storage.sql
-│       └── 0003_single_user_guard.sql
+│       ├── 0003_single_user_guard.sql
+│       ├── 0004_table_role_grants.sql
+│       └── 0005_phase2_task_event_helpers.sql
 ├── src/
 │   ├── proxy.ts              # next-intl routing + Supabase session protection
 │   ├── app/
@@ -87,6 +88,8 @@ Apply the SQL migrations in order using the **Supabase SQL Editor** or **Supabas
 1. `supabase/migrations/0001_initial_schema.sql` — Creates all 10 tables (`profiles`, `user_settings`, `accounts`, `categories`, `transactions`, `documents`, `tasks`, `notes`, `events`, `family_members`), indexes, `updated_at` triggers, auto-profile trigger, and composite ownership foreign keys.
 2. `supabase/migrations/0002_rls_and_storage.sql` — Enables RLS on all 10 tables (`auth.uid() = user_id`), blocks client role escalation, creates the private `documents` bucket (20 MB limit, PDF/JPG/JPEG/PNG/DOCX/XLSX), and attaches storage ownership policies.
 3. `supabase/migrations/0003_single_user_guard.sql` — Adds database-level defense-in-depth blocking additional signups once an owner exists while `app_config.allow_public_signup` is `false`.
+4. `supabase/migrations/0004_table_role_grants.sql` — Grants Supabase API roles the table privileges required by RLS.
+5. `supabase/migrations/0005_phase2_task_event_helpers.sql` — Synchronizes task completion timestamps.
 
 With the Supabase CLI:
 
@@ -144,11 +147,8 @@ npm run start        # Start production server
 ## Roadmap
 
 - **Phase 1 (Complete):** Foundation, dark design system, Supabase schema & RLS migrations, single-user auth, EN/BN localization, responsive dashboard shell, live dashboard queries, settings persistence.
-- **Phase 2:** Tasks, Notes (bilingual Markdown + auto-save), Calendar & Events, global search.
+- **Phase 2 (Complete):** Tasks, bilingual Markdown notes, monthly calendar, event CRUD, filtering, and pinned notes.
 - **Phase 3:** Personal Finance (accounts, categories, transactions, transfers, reports, CSV export).
 - **Phase 4:** Document Manager (private uploads, previews, signed URLs) & Family Hub.
 - **Phase 5:** Browser-side Productivity Toolkit (text, CSV, date, number, Excel helpers).
 - **Phase 6:** E2E Playwright tests, security review, performance optimization, production deployment.
-=======
-# personal-command-center
->>>>>>> 313a469fc7631ea93c0053421566788ff72a9faf

@@ -92,7 +92,7 @@ export function QuickSearchDialog({ open, onOpenChange }: QuickSearchDialogProps
                         <span>{tNav(item.id)}</span>
                       </span>
                       <span className="flex items-center gap-2">
-                        {item.phase > 1 && (
+                        {item.phase > 2 && (
                           <Badge variant="neutral">{tCommon("phaseBadge", { phase: item.phase })}</Badge>
                         )}
                         <CornerDownLeft className="h-3.5 w-3.5 text-muted-foreground" />
