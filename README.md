@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Personal Command Center
 
 A private, bilingual (English & বাংলা), dark-mode personal productivity and information management platform built with Next.js App Router, TypeScript (strict mode), Tailwind CSS, Supabase, PostgreSQL, and `next-intl`.
@@ -148,3 +149,6 @@ npm run start        # Start production server
 - **Phase 4:** Document Manager (private uploads, previews, signed URLs) & Family Hub.
 - **Phase 5:** Browser-side Productivity Toolkit (text, CSV, date, number, Excel helpers).
 - **Phase 6:** E2E Playwright tests, security review, performance optimization, production deployment.
+=======
+# personal-command-center
+>>>>>>> 313a469fc7631ea93c0053421566788ff72a9faf
