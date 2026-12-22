@@ -1,0 +1,248 @@
+{
+  "app": {
+    "name": "Personal Command Center",
+    "shortName": "PCC",
+    "tagline": "Private personal productivity, finance, and information workspace."
+  },
+  "common": {
+    "loading": "Loading...",
+    "save": "Save changes",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "search": "Search workspace...",
+    "openMenu": "Open navigation menu",
+    "collapseSidebar": "Collapse sidebar",
+    "expandSidebar": "Expand sidebar",
+    "language": "Language",
+    "english": "English",
+    "bengali": "বাংলা",
+    "theme": "Dark",
+    "currency": "BDT",
+    "timezone": "Asia/Dhaka",
+    "retry": "Try again",
+    "viewAll": "View all",
+    "noData": "No records yet",
+    "phaseBadge": "Phase {phase}",
+    "comingSoon": "Scheduled for upcoming phase",
+    "backToDashboard": "Back to dashboard",
+    "errorGeneric": "Something went wrong. Please try again."
+  },
+  "nav": {
+    "groups": {
+      "core": "Workspace",
+      "management": "Information",
+      "system": "System"
+    },
+    "items": {
+      "dashboard": "Dashboard",
+      "finance": "Finance",
+      "documents": "Documents",
+      "tasks": "Tasks",
+      "notes": "Notes",
+      "calendar": "Calendar",
+      "family": "Family Hub",
+      "tools": "Toolkit",
+      "settings": "Settings"
+    }
+  },
+  "header": {
+    "searchPlaceholder": "Jump to a module...",
+    "quickSearchTitle": "Quick navigation",
+    "quickSearchEmpty": "No matching modules found.",
+    "userMenuLabel": "Account menu",
+    "profile": "Settings & profile",
+    "signOut": "Sign out",
+    "signedInAs": "Signed in as",
+    "switchLanguage": "Switch language",
+    "ownerBadge": "Owner"
+  },
+  "auth": {
+    "loginTitle": "Sign in to your workspace",
+    "loginSubtitle": "Private single-user access secured by Supabase Authentication.",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "name@example.com",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "signInButton": "Sign in",
+    "signingIn": "Signing in...",
+    "invalidCredentials": "Invalid email or password. Please verify your credentials.",
+    "unauthorizedOwner": "This account is not authorized to access this private instance.",
+    "unconfiguredTitle": "Supabase configuration required",
+    "unconfiguredDescription": "Set NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_ANON_KEY in your .env.local file to enable authentication and live database access.",
+    "signedOutSuccess": "You have been signed out securely.",
+    "securityNote": "Public registration is disabled. New accounts must be provisioned by the instance owner.",
+    "validation": {
+      "emailRequired": "Please enter a valid email address.",
+      "passwordRequired": "Password is required."
+    }
+  },
+  "dashboard": {
+    "welcome": "Welcome back, {name}",
+    "subtitle": "Here is the live status of your personal workspace.",
+    "stats": {
+      "monthlyIncome": "Monthly income",
+      "monthlyIncomeHint": "Excluding transfers and opening balances",
+      "monthlyExpenses": "Monthly expenses",
+      "monthlyExpensesHint": "Tracked across all accounts this month",
+      "availableBalance": "Available balance",
+      "availableBalanceHint": "Opening balances plus net transaction flow",
+      "pendingTasks": "Pending tasks",
+      "pendingTasksHint": "Tasks waiting to be completed"
+    },
+    "quickActions": {
+      "title": "Quick actions",
+      "newTransaction": "Record transaction",
+      "newTask": "Add task",
+      "newNote": "Write note",
+      "uploadDocument": "Upload document",
+      "newEvent": "Add event"
+    },
+    "chart": {
+      "title": "Income vs expenses",
+      "description": "Six-month cash flow overview ({currency})",
+      "income": "Income",
+      "expense": "Expenses",
+      "emptyTitle": "No cash flow data yet",
+      "emptyDescription": "Record your first income or expense transaction in the Finance module to populate this chart."
+    },
+    "recentTransactions": {
+      "title": "Recent transactions",
+      "emptyTitle": "No transactions recorded",
+      "emptyDescription": "Add an account and log your first income or expense to see activity here."
+    },
+    "upcomingEvents": {
+      "title": "Upcoming events",
+      "emptyTitle": "No upcoming events",
+      "emptyDescription": "Schedule birthdays, bills, and important dates to keep track of them here."
+    },
+    "pendingTasksList": {
+      "title": "Pending tasks",
+      "emptyTitle": "All caught up",
+      "emptyDescription": "You have no pending tasks right now."
+    },
+    "recentDocuments": {
+      "title": "Recent documents",
+      "emptyTitle": "No documents uploaded",
+      "emptyDescription": "Upload important PDFs, images, or spreadsheets into your private vault."
+    },
+    "setupBanner": {
+      "title": "Phase 1 foundation is active",
+      "description": "Your database schema, Row Level Security policies, bilingual routing, and authentication layer are ready. Upcoming modules will unlock across Phases 2 through 5."
+    },
+    "errorBanner": {
+      "title": "Could not load live dashboard metrics",
+      "description": "Verify that Supabase migrations 0001–0003 have been applied to your project database."
+    },
+    "emptyAction": "Open module"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your workspace defaults, language, and account details.",
+    "profileSection": {
+      "title": "Profile",
+      "description": "Details associated with your authenticated Supabase account.",
+      "fullName": "Display name",
+      "email": "Email address",
+      "role": "Workspace role"
+    },
+    "preferencesSection": {
+      "title": "Workspace defaults",
+      "description": "Saved to your user_settings table and reflected across the application.",
+      "language": "Interface language",
+      "timezone": "Timezone",
+      "currency": "Currency",
+      "theme": "Appearance",
+      "themeDarkLocked": "Dark charcoal (default)",
+      "saved": "Preferences updated.",
+      "saveError": "Could not update preferences. Ensure database migrations are applied."
+    },
+    "securitySection": {
+      "title": "Security status",
+      "description": "Protections active on this Personal Command Center instance.",
+      "rlsActive": "Row Level Security (RLS) policies defined on all 10 tables",
+      "privateStorage": "Private Supabase Storage bucket with signed URL design",
+      "singleUserGuard": "Single-user signup guard migration included"
+    }
+  },
+  "modules": {
+    "finance": {
+      "title": "Personal Finance",
+      "subtitle": "Track accounts, categories, income, expenses, transfers, and BDT cash flow reports.",
+      "phaseNote": "Full finance CRUD, charts, and CSV export are planned for Phase 3. Database tables and ownership constraints are already provisioned.",
+      "highlights": [
+        "NUMERIC(14,2) storage with exact minor-unit calculations",
+        "Cash, bank, mobile banking, and custom account types",
+        "Transfers isolated from monthly income and expense totals",
+        "Monthly reports, custom date ranges, and CSV export"
+      ]
+    },
+    "tasks": {
+      "title": "Task Management",
+      "subtitle": "Organize daily work across pending, in-progress, and completed states with priorities.",
+      "phaseNote": "Interactive task lists and board views are planned for Phase 2. The tasks table and RLS policies are ready.",
+      "highlights": [
+        "Create, edit, complete, and delete tasks",
+        "Filter by status and priority level",
+        "Due date tracking in Asia/Dhaka timezone",
+        "List and board-style workflow views"
+      ]
+    },
+    "notes": {
+      "title": "Personal Notes",
+      "subtitle": "Capture Markdown notes in English or Bengali with tags, pinning, and debounced auto-save.",
+      "phaseNote": "The full bilingual Markdown notes editor is planned for Phase 2. The notes table and GIN tag index are ready.",
+      "highlights": [
+        "English and Bengali Unicode content support",
+        "Markdown formatting and pinned highlights",
+        "Fast full-text and tag-based filtering",
+        "Auto-save with unsaved-change protection"
+      ]
+    },
+    "calendar": {
+      "title": "Calendar & Events",
+      "subtitle": "Manage monthly events, birthdays, bills, and important dates in Asia/Dhaka timezone.",
+      "phaseNote": "Interactive monthly calendar views and event CRUD are planned for Phase 2. The events table is ready.",
+      "highlights": [
+        "Monthly calendar grid with event badges",
+        "Birthday reminders and yearly recurrence",
+        "Timezone-consistent TIMESTAMPTZ storage",
+        "Quick event creation and editing"
+      ]
+    },
+    "documents": {
+      "title": "Document Manager",
+      "subtitle": "Store important PDFs, images, DOCX, and XLSX files inside a private encrypted vault.",
+      "phaseNote": "Private upload, preview, rename, and signed-URL download flows are planned for Phase 4. Bucket policies are ready.",
+      "highlights": [
+        "Private bucket path layout: {user_id}/{document_id}/{filename}",
+        "Supports PDF, JPG, JPEG, PNG, DOCX, and XLSX up to 20 MB",
+        "Signed URLs only — no public file exposure",
+        "Category filtering and metadata search"
+      ]
+    },
+    "family": {
+      "title": "Family Hub",
+      "subtitle": "Maintain private records for family members, relationships, birthdays, and notes.",
+      "phaseNote": "Family member records and important date tracking are planned for Phase 4. The family_members table is ready.",
+      "highlights": [
+        "Store names, relationships, and dates of birth",
+        "Track anniversaries and key family dates",
+        "Private RLS-protected personal notes",
+        "Streamlined layout without unneeded complexity"
+      ]
+    },
+    "tools": {
+      "title": "Productivity Toolkit",
+      "subtitle": "Privacy-first browser utilities for Excel formulas, text cleanup, CSV deduplication, and formatting.",
+      "phaseNote": "Client-side text, CSV, date, number, and Excel utilities are planned for Phase 5. Zero server uploads required.",
+      "highlights": [
+        "Text Extractor and Text Splitter/Joiner",
+        "Duplicate Finder and CSV Cleaner",
+        "Number & Currency Formatter (BDT-aware)",
+        "Date Formatter and Excel Formula Helper"
+      ]
+    }
+  }
+}
